@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Known issues and workarounds
+    url: https://github.com/RickHinfelaar/JustSkyThings-Reports/blob/main/KNOWN_ISSUES.md
+    about: Check here first. Some problems already have a fix you can apply.
+  - name: How to report and share logs safely
+    url: https://github.com/RickHinfelaar/JustSkyThings-Reports#logs-and-crash-reports
+    about: Where to find logs and what to remove before you share them.

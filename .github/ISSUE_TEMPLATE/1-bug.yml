@@ -1,0 +1,88 @@
+name: Bug
+description: Something in the pack works wrong.
+title: "[Bug] "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please [search existing issues](https://github.com/RickHinfelaar/JustSkyThings-Reports/issues?q=is%3Aissue) first, and check [Known issues](https://github.com/RickHinfelaar/JustSkyThings-Reports/blob/main/KNOWN_ISSUES.md).
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+      description: Title screen, bottom left.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: island
+    attributes:
+      label: Island
+      options:
+        - Computer
+        - Table
+        - Hardcore
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where does it happen?
+      options:
+        - Singleplayer
+        - Multiplayer (dedicated server)
+        - Multiplayer (LAN or open to LAN)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Goo or goo spreads
+        - Foundry or GeOre
+        - EMC or ProjectE
+        - AE2 or the Computer island
+        - A machine or another mod
+        - Island, lobby or /island
+        - Party or team sync
+        - Performance or lag
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Place ...
+        2. Right-click ...
+        3. ...
+  - type: input
+    id: log
+    attributes:
+      label: Log link
+      description: Upload `logs/latest.log` to https://mclo.gs and paste the link. Read it first and remove anything private.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Drag images here if they help.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the existing issues and did not find this one.
+          required: true
+        - label: I checked any log I shared for private details.
+          required: true

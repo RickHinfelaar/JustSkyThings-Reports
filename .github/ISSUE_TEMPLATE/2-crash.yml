@@ -1,0 +1,68 @@
+name: Crash
+description: The game or server closes, freezes for good, or will not start.
+title: "[Crash] "
+labels: ["crash", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A crash report tells us almost everything. In the CurseForge app: right-click the pack → **Open Folder** → `crash-reports`, take the newest file.
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: side
+    attributes:
+      label: What crashed?
+      options:
+        - The game (client)
+        - A dedicated server
+        - The game while joining a server
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: When?
+      options:
+        - While starting the game
+        - While creating or loading a world
+        - While playing
+        - While joining a server
+    validations:
+      required: true
+  - type: input
+    id: crash
+    attributes:
+      label: Crash report link
+      description: Upload the newest file from `crash-reports/` to https://mclo.gs and paste the link.
+    validations:
+      required: true
+  - type: input
+    id: log
+    attributes:
+      label: Log link
+      description: "`logs/latest.log` on https://mclo.gs. Read it first and remove anything private."
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you doing?
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Did you change the pack?
+      description: Added or removed mods, changed configs, memory settings, shaders.
+      placeholder: "No changes. 8 GB of memory."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked any file I shared for private details.
+          required: true

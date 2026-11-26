@@ -1,0 +1,27 @@
+name: Suggestion
+description: An idea, a balance change or a quality-of-life wish.
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should change, and why would it make the pack better?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Progression or quests
+        - Balance or EMC
+        - A mod to add or remove
+        - Quality of life
+        - Something else
+  - type: input
+    id: version
+    attributes:
+      label: Pack version you play
+      placeholder: "1.0.0"

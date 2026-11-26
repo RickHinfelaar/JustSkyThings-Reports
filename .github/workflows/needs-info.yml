@@ -1,0 +1,24 @@
+# Closes reports that wait on the reporter ("needs info") for 14 days.
+# Only that label is touched; every other issue stays open until handled.
+name: Close reports without an answer
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          only-labels: "needs info"
+          days-before-stale: 10
+          days-before-close: 4
+          days-before-pr-stale: -1
+          days-before-pr-close: -1
+          stale-issue-label: "stale"
+          stale-issue-message: "This report still needs the information asked above. It closes in 4 days without an answer; reply any time to keep it open."
+          close-issue-message: "Closed because the information we asked for did not arrive. Reply with it and we will reopen."
+          remove-stale-when-updated: true
