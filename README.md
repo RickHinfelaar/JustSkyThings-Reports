@@ -8,7 +8,7 @@ This is the public bug tracker for the **Just Sky Things** modpack (Minecraft 1.
 
 1. **Search first.** Open the [issue list](https://github.com/RickHinfelaar/JustSkyThings-Reports/issues?q=is%3Aissue) and type a word from your problem. If it is there, add a 👍 or a comment instead of a new issue.
 2. **Check [Known issues](KNOWN_ISSUES.md).** Some problems already have a workaround.
-3. **Use the latest pack version.** The version is on the title screen, bottom left. Note it in your report.
+3. **Use the latest pack version.** The CurseForge app shows the installed version on the pack's page, next to its name. Note it in your report.
 4. **One problem per issue.** Two bugs in one report get lost.
 
 ## Pick the right form
