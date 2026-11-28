@@ -4,7 +4,7 @@ Problems we know about, with a workaround where there is one. Fixed items move t
 
 ## 1.2
 
-- **No way to get Ars' Archwood**
+- **No way to get Ars' Archwood.**
   Adding a custom recipe in 1.3
 - **Hardcore start doesnt have grass.**
   Use philospher's stone, intended grind. Hardcore start doesn't have a chronological questbook.
